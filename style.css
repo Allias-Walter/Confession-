@@ -1,0 +1,18 @@
+.love-confession {
+    background-color: #f9e3fc;
+    font-family: 'Arial', sans-serif;
+    color: #6200ea;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.love-confession h1 {
+    font-size: 24px;
+    text-align: center;
+}
+
+.love-confession p {
+    font-size: 16px;
+    line-height: 1.6;
+}
